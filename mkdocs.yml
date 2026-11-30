@@ -1,0 +1,10 @@
+site_name: F1 Data Engineering
+theme:
+  name: material
+docs_dir: docs
+nav:
+  - Inicio: index.md
+  - Arquitetura: architecture.md
+  - Setup: setup.md
+  - Execucao: execution.md
+  - Endpoints: endpoints.md
