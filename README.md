@@ -38,10 +38,16 @@ poetry run task test
 poetry run task lint
 poetry run task format
 poetry run task doc
-poetry run mkdocs serve - vá em http://127.0.0.1:8000
+poetry run mkdocs serve
+poetry run pre-commit install
 ```
 
 O comando `test` executa a suite e cobertura. `lint` verifica o projeto,
 `format` aplica a formatacao e `doc` gera a documentacao em modo strict.
+O `pre-commit install` configura os hooks locais, que verificam e formatam
+arquivos antes de cada commit. O GitHub Actions repete as verificacoes em
+pull requests e pushes.
+
+O `mkdocs serve` inicia a documentação local em http://127.0.0.1:8000.
 
 Consulte `docs/` para a documentacao do projeto.
