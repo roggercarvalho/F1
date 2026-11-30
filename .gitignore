@@ -1,0 +1,73 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+.hypothesis/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python packaging and build output
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+share/python-wheels/
+wheelhouse/
+MANIFEST
+
+# Local Poetry configuration; keep poetry.lock tracked for reproducibility
+/poetry.toml
+
+# Collected OpenF1 data (raw and curated output)
+/data/
+
+# Generated MkDocs site
+/site/
+
+# Test and coverage output
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+nosetests.xml
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets.toml
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# IDE and operating system files
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
